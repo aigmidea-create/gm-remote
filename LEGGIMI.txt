@@ -1,0 +1,19 @@
+GM REMOTE — Web app personale, non ufficiale, per TV LG webOS
+
+Nessun abbonamento, nessun account GM, nessun servizio cloud o dato inviato a terzi.
+Richiede un PC Windows acceso, connesso alla stessa rete della TV e dell'iPhone.
+Non è un'app nativa iOS: si usa da Safari e si può aggiungere alla schermata Home.
+
+1. Estrai tutti i file dello ZIP in una cartella Windows.
+2. Se Python 3 non è già installato, scaricalo gratuitamente da https://www.python.org/downloads/windows/ (seleziona Add Python to PATH).
+3. Avvia AVVIA_GM_REMOTE.bat. Se Windows chiede di autorizzare la rete, consenti solo per Reti private, non pubbliche. Non aprire porte sul router e non configurare accesso Internet.
+4. Sul PC apparirà il link personale http://...:8765/#... . Sul tuo iPhone, collegato al Wi-Fi, aprilo in Safari. Il PC deve restare acceso e il programma aperto. Conserva il link in privato: chi lo conosce sulla tua rete può usare il telecomando.
+5. Premi Cerca TV LG; se non compare la TV, inserisci l'IP dalla pagina Informazioni/Connessione di rete del televisore (oppure dal router). Premi Collega TV. Conferma la richiesta sulla TV o digita il PIN mostrato. Il riconoscimento viene conservato sul PC.
+6. In Safari premi Condividi, poi Aggiungi alla schermata Home.
+7. Se non funziona: controlla che telefono, PC e TV siano nella stessa rete domestica e che Windows non blocchi la porta TCP 8765. Per TV webOS precedenti prova la modalità compatibilità solo sulla tua rete di fiducia. Se appare un errore relativo al certificato, verifica l'IP e dissocia soltanto se sei certo che sia il tuo televisore.
+
+Funzioni: volume, canali, tasti direzionali, OK, indietro, home, numeri, menu, spegnimento, riproduzione, scorciatoie app (se installate e supportate dal modello).
+L'accensione da standby e la gestione completa del puntatore non sono implementate. Non viene promesso il funzionamento su modelli NetCast o firmware che non consentono il protocollo di controllo webOS. I tasti e le app possono variare per modello.
+La comunicazione PC–TV usa TLS con certificato memorizzato dopo la prima associazione, o la modalità non cifrata esplicitamente selezionata. Il browser comunica con il PC tramite HTTP privato. Non utilizzare su Wi-Fi pubblici o esporre il programma via Internet. Le impostazioni rimangono in %LOCALAPPDATA%\GMRemote; per rimuoverle chiudi il programma e cancella tale cartella.
+
+Versione 1.0: verifica software locale e simulazione protocollo; nessun test su TV fisica o iPhone reale in fase di consegna.
